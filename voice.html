@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>voice to text</title>
+</head>
+<link rel="stylesheet" href="voice.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<body>
+    <div class="wrapper">
+        <div class="box1">
+            <button><a href="index.html"><i class="fa-solid fa-house fa-bounce" style="color: rgb(209, 38, 95); font-size: 1.5rem; margin-right: 10px;"></i></a></button>
+            <br><marquee><a href="text.html">Text To Voice<span1>Converter </span1>👈click here..!</a></marquee>    
+        </div>
+
+        <h1> Voice To Text <span>Converter</span>👇</h1>
+
+         <textarea id="output" readonly placeholder="Speek now...!"></textarea>
+            <div class="box">
+             <button id="start-btn" onclick="startRecording()"><i class="fa-solid fa-microphone-lines fa-beat-fade" style="color: plum;"></i></button>
+             <button id="stop-btn" onclick="stopRecording()" disabled><i class="fa-regular fa-circle-stop fa-shake" style="color: rgb(255, 0, 51);"></i></button>
+             <button id="clearBtn" onclick="clearText()" disabled><i class="fa-solid fa-eraser fa-beat" style="color: purple;"></i></button>
+             <button id="download-btn" onclick="downloadText()" disabled><i class="fa-solid fa-download fa-bounce" style="color: rgb(5, 197, 5);"></i></button>
+            </div>
+    </div>
+
+    <script src="voice.js"></script>
+</body>
+</html>
+
+<!-- placeholder="Start recording to transcribe your voice..." -->
